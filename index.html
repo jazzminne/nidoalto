@@ -154,6 +154,8 @@
   @media (min-width: 640px) and (max-width: 1399px) { .nav__bar { gap: 28px; } .nav__links .nav__link { padding-inline: 9px; } }
   @media (min-width: 1024px) and (max-width: 1239px) { .nav__bar { gap: 20px; } .nav__links .nav__link { padding-inline: 7px; font-size: 14px; } .nav__actions .btn { padding-inline: 16px; font-size: 14px; } .nav-btn__more { display: none; } }
   @media (min-width: 1024px) and (max-width: 1149px) { .nav__bar { gap: 12px; } .nav__links .nav__link { padding-inline: 5px; } }
+  @media (min-width: 1024px) and (max-width: 1439px) { .nav-btn__more { display: none; } }
+  @media (min-width: 1024px) and (max-width: 1099px) { .nav__bar { gap: 8px; } .nav__links .nav__link { padding-inline: 3px; font-size: 13px; } .nav__links { gap: 2px; } .nav__logo { font-size: 18px; } .nav__logo .mark[data-mark="nido"] { width: 36px; height: 24px; } }
   /* ---- aire entre secciones: cada sección crece con su contenido (nunca se encima con la siguiente) y lleva márgenes amplios ---- */
   main > :is(section, .section):not(.hero), footer.closing {
     height: auto; min-height: calc(var(--h, 1) * 100svh);
@@ -186,6 +188,7 @@
     <a class="skip-link" href="#top">Ir al contenido</a>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="nido" aria-hidden="true"></span>Nido Alto</a>
     <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="nosotros.html">Nosotros</a></div>
       <div class="nav__item">
         <a class="nav__link" href="#hospedaje">Hospedaje <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu">
@@ -204,21 +207,25 @@
         </div>
       </div>
       <div class="nav__item">
-        <a class="nav__link" href="restaurante.html">Restaurante <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="nav__link" href="restaurante.html">Manos de Viento <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu">
           <div class="wrap grid">
             <a class="menu-card span-4" href="restaurante.html">
               <div class="panel"><img class="frame__img" src="assets/img/manos-de-viento-tortillas-500.jpg" alt="Cocineras de Manos de Viento haciendo tortillas en el comal" data-source="client" data-subject="cocina de Manos de Viento" style="object-position: 50% 50%"></div>
-              <span class="t-card">Manos de Viento</span>
-              <span class="t-small muted">Comida tradicional y tortillas a mano</span>
+              <span class="t-card">Restaurante</span>
+              <span class="t-small muted">Comida de fogón tradicional</span>
+            </a>
+            <a class="menu-card span-4" href="artesanias.html">
+              <div class="panel"><img class="frame__img" src="assets/img/nido-alto-tienda-artesanias-900.jpg" alt="Artesanas de Manos de Viento con sus piezas frente a la tienda" data-source="client" data-subject="tienda de artesanías" style="object-position: 40% 55%"></div>
+              <span class="t-card">Artesanías</span>
+              <span class="t-small muted">Piezas hechas a mano en la Meseta</span>
             </a>
           </div>
         </div>
       </div>
       <div class="nav__item"><a class="nav__link" href="recorridos.html">Recorridos</a></div>
-      <div class="nav__item"><a class="nav__link" href="mercadito.html">Mercadito</a></div>
-      <div class="nav__item"><a class="nav__link" href="meseta.html">La Meseta</a></div>
-      <div class="nav__item"><a class="nav__link" href="nosotros.html">Nosotros</a></div>
+      <div class="nav__item"><a class="nav__link" href="mercadito.html">Mercadito Yoliztli</a></div>
+      <div class="nav__item"><a class="nav__link" href="blog.html">Blog</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" aria-label="Reservar por WhatsApp" href="https://wa.me/?text=Hola%2C%20quiero%20reservar%20en%20Nido%20Alto"><span>Reservar<span class="nav-btn__more"> por WhatsApp</span></span></a>

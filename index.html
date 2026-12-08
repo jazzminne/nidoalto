@@ -128,6 +128,13 @@
   #hospedaje .tile[href="cabana.html"] .tile__head h3::before { background: var(--na-arcilla); }
   #hospedaje .tile[href="camping.html"] .tile__head h3::before { background: var(--na-olivo); }
   .footer .nav__logo .mark { background: var(--na-bosque); }
+  /* logo de Nido Alto: el dibujo del pino y el sol, como máscara para que tome el color del menú */
+  .mark[data-mark="nido"] { -webkit-mask: url("assets/img/logo-nido-alto.png") center / contain no-repeat; mask: url("assets/img/logo-nido-alto.png") center / contain no-repeat; width: 66px; height: 44px; background: var(--na-bosque); }
+  @media (max-width: 1239px) { .nav__logo .mark[data-mark="nido"] { width: 54px; height: 36px; } }
+  .nav__logo { gap: 10px; }
+  @media (min-width: 1024px) and (max-width: 1149px) { .nav__logo { gap: 6px; } .nav__logo .mark[data-mark="nido"] { width: 42px; height: 28px; } }
+  .footer .nav__logo .mark[data-mark="nido"] { width: 1.5em; height: 1em; margin-right: 0.25em; vertical-align: -0.12em; }
+  @media (max-width: 639px) { .nav__logo .mark[data-mark="nido"]:not(.mark--initial) { width: 45px; height: 30px; } }
   #contact .closing__cta > .section-head { max-width: none; }
   #contact .section-head .type-moment { font: var(--display-weight) clamp(48px, 6.6vw, 96px)/1.02 var(--font-display); letter-spacing: -0.03em; margin: 0; }
   #contact .type-moment a { display: inline-block; min-height: 44px; font: inherit; color: inherit; text-decoration: none; }
@@ -169,7 +176,7 @@
 <body>
 <!-- type: place (turismo rural: cabaña, camping, restaurante, tienda, recorridos)
      deal: hero carrusel de 3 fotos a pantalla completa (pedido del cliente: sierra de Jala, fogata, milpa), nav nav-cards, close close-type con el momento address,
-     footer footer-columns, rhythm surface-pairs, buttons arrow, mark leaf, offer pair, place trio, type moment address, rooms side
+     footer footer-columns, rhythm surface-pairs, buttons arrow, mark logo del cliente (pino y sol), offer pair, place trio, type moment address, rooms side
      palette: paleta del cliente (dic 2026): blanco piedra, café tierra, verde bosque, olivo, arcilla, ocre; fondos piedra / bosque / arcilla / olivo; type Fraunces (títulos) + Inter (textos)
      moments: word-highlight en #nido-alto (la filosofía de la familia)
      Fotos: todas son provisionales (stand-ins de Wikimedia Commons) hasta tener las del cliente. -->
@@ -177,7 +184,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Ir al contenido</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="leaf" aria-hidden="true"></span>Nido Alto</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="nido" aria-hidden="true"></span>Nido Alto</a>
     <nav class="nav__links" aria-label="Principal">
       <div class="nav__item">
         <a class="nav__link" href="#hospedaje">Hospedaje <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -346,7 +353,7 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="leaf" aria-hidden="true"></span>Nido Alto</a>
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="nido" aria-hidden="true"></span>Nido Alto</a>
           <p class="footer__lede">Turismo rural familiar en la Meseta de Juanacatlán.</p>
         </div>
         <div class="span-2 footer__col"><h3>Hospedaje</h3><ul><li><a href="cabana.html">Cabaña</a></li><li><a href="camping.html">Camping</a></li></ul></div>
